@@ -9,6 +9,16 @@
         {
             "title": "12-Year-Old Linux Kernel Vulnerability Allows Remote Root Access Without Authentication",
             "link": "https://cyberpress.org/12-year-old-linux-kernel-vulnerability-allows-remote-root-access-without-authentication/"
+        },
+        {
+            "title": "12-Year-Old Linux Kernel Flaw Allows Hackers to Take Over Servers Without Passwords",
+            "link": "https://gbhackers.com/12-year-old-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2026-124286": [
+        {
+            "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
+            "link": "https://cybersecuritynews.com/critical-erlang-otp-flaw/"
         }
     ]
 }
