@@ -1,0 +1,26 @@
+{
+    "CVE-2026-120705": [
+        {
+            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+    ],
+    "CVE-2026-136716": [
+        {
+            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+    ],
+    "CVE-2026-129243": [
+        {
+            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+    ],
+    "CVE-2026-99362": [
+        {
+            "title": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+            "link": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html"
+        }
+    ]
+}
