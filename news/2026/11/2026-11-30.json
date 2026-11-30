@@ -1,0 +1,30 @@
+{
+    "CVE-2026-124286": [
+        {
+            "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+            "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+        }
+    ],
+    "CVE-2026-72898": [
+        {
+            "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+            "link": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"
+        }
+    ],
+    "CVE-2026-125812": [
+        {
+            "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
+            "link": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Critical WP Rocket Vulnerability to Compromise WordPress Websites",
+            "link": "https://gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability/"
+        }
+    ],
+    "CVE-2026-136706": [
+        {
+            "title": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
+            "link": "https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/"
+        }
+    ]
+}
