@@ -1,0 +1,8 @@
+{
+    "CVE-2026-123007": [
+        {
+            "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/"
+        }
+    ]
+}
