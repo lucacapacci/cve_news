@@ -4,5 +4,81 @@
             "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/"
         }
+    ],
+    "CVE-2026-97631": [
+        {
+            "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+            "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        }
+    ],
+    "CVE-2026-125812": [
+        {
+            "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        }
+    ],
+    "CVE-2026-61500": [
+        {
+            "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        }
+    ],
+    "CVE-2026-136998": [
+        {
+            "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
+            "link": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/"
+        },
+        {
+            "title": "Docker Sandboxes Vulnerability Lets Malicious AI Agents Steal OpenAI, Anthropic and GitHub API Keys",
+            "link": "https://gbhackers.com/docker-sandboxes-vulnerability/"
+        }
+    ],
+    "CVE-2026-70229": [
+        {
+            "title": "Windows Server LDAP Signing Bypass Vulnerability Lets Hackers Compromise Active Directory Domains",
+            "link": "https://gbhackers.com/windows-server-ldap-signing-bypass-vulnerability/"
+        }
+    ],
+    "CVE-2026-98232": [
+        {
+            "title": "USB2Shell Linux Kernel Vulnerability Allows Root Access Through Malicious USB Devices Without Login",
+            "link": "https://gbhackers.com/usb2shell-linux-kernel-vulnerability/"
+        }
+    ],
+    "CVE-2025-55182": [
+        {
+            "title": "Hackers Exploit React2Shell to Steal 50,000 Credentials From 19,000 Servers",
+            "link": "https://gbhackers.com/react2shell-exploitation-campaign/"
+        }
+    ],
+    "CVE-2026-137932": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137931": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137933": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137934": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137935": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
     ]
 }
