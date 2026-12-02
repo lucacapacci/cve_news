@@ -1,0 +1,156 @@
+{
+    "CVE-2026-137285": [
+        {
+            "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+            "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        }
+    ],
+    "CVE-2026-124827": [
+        {
+            "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+            "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+            "link": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies"
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+            "link": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+            "link": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies"
+        }
+    ],
+    "CVE-2026-61500": [
+        {
+            "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers",
+            "link": "https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/"
+        },
+        {
+            "title": "CISA Flags Critical Rejetto HFS Vulnerability Used in Attacks Targeting Check Point Servers",
+            "link": "https://cyberpress.org/cisa-flags-critical-rejetto-hfs-vulnerability/"
+        }
+    ],
+    "CVE-2026-35190": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-95692": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-120665": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-107494": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-88823": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-84786": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-95691": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-121482": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-120667": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-107493": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-88822": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-84785": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-120666": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-124709": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-123780": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2026-107496": [
+        {
+            "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+            "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/"
+        }
+    ],
+    "CVE-2018-10561": [
+        {
+            "title": "Hackers Turn Linux Servers and Smart Devices Into Weapons for Cyberattacks",
+            "link": "https://cyberpress.org/hackers-weaponize-linux-iot/"
+        }
+    ],
+    "CVE-2026-16232": [
+        {
+            "title": "CISA Flags Critical Rejetto HFS Vulnerability Used in Attacks Targeting Check Point Servers",
+            "link": "https://cyberpress.org/cisa-flags-critical-rejetto-hfs-vulnerability/"
+        }
+    ],
+    "CVE-2025-55182": [
+        {
+            "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
+            "link": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html"
+        }
+    ]
+}
