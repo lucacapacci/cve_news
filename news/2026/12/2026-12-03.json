@@ -1,0 +1,252 @@
+{
+    "CVE-2026-137330": [
+        {
+            "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+        },
+        {
+            "title": "vBulletin2Shell Exploit Lets Hackers Gain Remote Code Execution Without Login",
+            "link": "https://gbhackers.com/vbulletin2shell-exploit/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical vBulletin2Shell Flaw to Take Over Forum Servers Without Login",
+            "link": "https://cyberpress.org/exploit-critical-vbulletin2shell-flaw/"
+        }
+    ],
+    "CVE-2026-136858": [
+        {
+            "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+            "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+        },
+        {
+            "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+            "link": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+        }
+    ],
+    "CVE-2026-132825": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality"
+        }
+    ],
+    "CVE-2026-124194": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-4577": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-102895": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-123218": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-114625": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-116606": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-111497": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality"
+        }
+    ],
+    "CVE-2026-97229": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-19868": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2019-11043": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-125350": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-123158": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-76418": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-123007": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality"
+        }
+    ],
+    "CVE-2026-114713": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-116779": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-119977": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-123039": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-118527": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-111560": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2012-1823": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-115731": [
+        {
+            "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+            "link": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+            "listOnly": true
+        }
+    ],
+    "CVE-2025-32711": [
+        {
+            "title": "Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails",
+            "link": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/"
+        }
+    ],
+    "CVE-2026-137328": [
+        {
+            "title": "Hackers Could Exploit Critical vBulletin2Shell Flaw to Take Over Forum Servers Without Login",
+            "link": "https://cyberpress.org/exploit-critical-vbulletin2shell-flaw/"
+        }
+    ],
+    "CVE-2026-137329": [
+        {
+            "title": "Hackers Could Exploit Critical vBulletin2Shell Flaw to Take Over Forum Servers Without Login",
+            "link": "https://cyberpress.org/exploit-critical-vbulletin2shell-flaw/"
+        }
+    ],
+    "CVE-2026-115413": [
+        {
+            "title": "Hackers Could Exploit MCP Server Vulnerabilities to Execute Commands on Developers\u2019 Machines",
+            "link": "https://cyberpress.org/exploit-mcp-server-vulnerabilities/"
+        }
+    ],
+    "CVE-2023-42793": [
+        {
+            "title": "CYFIRMA Warns Russian APT29 Hackers Could Hijack Cloud Accounts Through Stolen Login Tokens",
+            "link": "https://cyberpress.org/apt29-threatens-cloud-accounts/"
+        }
+    ],
+    "CVE-2026-87890": [
+        {
+            "title": "Django4shell: Critical GeoDjango Flaw Enables Remote Code Execution",
+            "link": "https://www.cysecurity.news/2026/12/django4shell-critical-geodjango-flaw.html"
+        }
+    ],
+    "CVE-2026-124827": [
+        {
+            "title": "Django4shell: Critical GeoDjango Flaw Enables Remote Code Execution",
+            "link": "https://www.cysecurity.news/2026/12/django4shell-critical-geodjango-flaw.html"
+        }
+    ],
+    "CVE-2026-15307": [
+        {
+            "title": "Django4shell: Critical GeoDjango Flaw Enables Remote Code Execution",
+            "link": "https://www.cysecurity.news/2026/12/django4shell-critical-geodjango-flaw.html"
+        }
+    ],
+    "CVE-2026-87887": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-87887",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
+        }
+    ]
+}
