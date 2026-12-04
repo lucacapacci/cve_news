@@ -1,0 +1,330 @@
+{
+    "CVE-2026-87887": [
+        {
+            "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+            "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        },
+        {
+            "title": "Hackers Actively Exploit Acronis Backup Flaw to Access Sensitive Server Data",
+            "link": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers",
+            "link": "https://cyberpress.org/acronis-backup-flaw/"
+        },
+        {
+            "title": "Acronis Backup Vulnerability Actively Exploited to Steal Sensitive Data Without Authentication",
+            "link": "https://gbhackers.com/acronis-backup-vulnerability/"
+        }
+    ],
+    "CVE-2026-139995": [
+        {
+            "title": "React Router Security Flaw Could Let Hackers Crash Web Applications Without Login",
+            "link": "https://cybersecuritynews.com/react-router-security-flaw/"
+        }
+    ],
+    "CVE-2023-20598": [
+        {
+            "title": "Lunex Malware Could Let Hackers Steal Passwords and Secretly Control Windows PCs",
+            "link": "https://cybersecuritynews.com/lunex-windows-malware/"
+        }
+    ],
+    "CVE-2026-127148": [
+        {
+            "title": "Critical PLC2Shell Flaw Could Let Hackers Take Over Industrial Controllers Without Login",
+            "link": "https://cybersecuritynews.com/critical-plc2shell-flaw/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical CODESYS Flaw to Execute Commands on Industrial Controllers",
+            "link": "https://cyberpress.org/critical-codesys-flaw/"
+        },
+        {
+            "title": "Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication",
+            "link": "https://gbhackers.com/critical-plc2shell-vulnerability/"
+        }
+    ],
+    "CVE-2026-87904": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-93025": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108145": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108144": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108146": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108142": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-93027": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-105479": [
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-139281": [
+        {
+            "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls and Reach Restricted Services",
+            "link": "https://gbhackers.com/21-year-old-linux-kernel-flaw/"
+        },
+        {
+            "title": "Critical Linux Kernel Flaw Lets Hackers Bypass Firewall Rules and Access Restricted Services",
+            "link": "https://cyberpress.org/critical-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2026-124194": [
+        {
+            "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+            "link": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/"
+        }
+    ],
+    "CVE-2026-41940": [
+        {
+            "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers",
+            "link": "https://cyberpress.org/acronis-backup-flaw/"
+        }
+    ],
+    "CVE-2026-125686": [
+        {
+            "title": "Hackers Could Exploit TeamViewer Flaws to Execute Code and Gain SYSTEM Privileges",
+            "link": "https://cyberpress.org/exploit-teamviewer-flaws/"
+        }
+    ],
+    "CVE-2026-125687": [
+        {
+            "title": "Hackers Could Exploit TeamViewer Flaws to Execute Code and Gain SYSTEM Privileges",
+            "link": "https://cyberpress.org/exploit-teamviewer-flaws/"
+        }
+    ],
+    "CVE-2026-125689": [
+        {
+            "title": "Hackers Could Exploit TeamViewer Flaws to Execute Code and Gain SYSTEM Privileges",
+            "link": "https://cyberpress.org/exploit-teamviewer-flaws/"
+        }
+    ],
+    "CVE-2026-125688": [
+        {
+            "title": "Hackers Could Exploit TeamViewer Flaws to Execute Code and Gain SYSTEM Privileges",
+            "link": "https://cyberpress.org/exploit-teamviewer-flaws/"
+        }
+    ],
+    "CVE-2026-111586": [
+        {
+            "title": "Hackers Could Exploit TeamViewer Flaws to Execute Code and Gain SYSTEM Privileges",
+            "link": "https://cyberpress.org/exploit-teamviewer-flaws/"
+        }
+    ],
+    "CVE-2026-121016": [
+        {
+            "title": "Hackers Could Exploit Critical CODESYS Flaw to Execute Commands on Industrial Controllers",
+            "link": "https://cyberpress.org/critical-codesys-flaw/"
+        }
+    ],
+    "CVE-2026-121017": [
+        {
+            "title": "Hackers Could Exploit Critical CODESYS Flaw to Execute Commands on Industrial Controllers",
+            "link": "https://cyberpress.org/critical-codesys-flaw/"
+        }
+    ],
+    "CVE-2026-121018": [
+        {
+            "title": "Hackers Could Exploit Critical CODESYS Flaw to Execute Commands on Industrial Controllers",
+            "link": "https://cyberpress.org/critical-codesys-flaw/"
+        }
+    ],
+    "CVE-2026-93022": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108141": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-87905": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93021": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108140": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93028": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108143": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-21670": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-93020": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-87906": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93023": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-105477": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108139": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108556": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108557": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-87903": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108138": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-4577": [
+        {
+            "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files",
+            "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/"
+        }
+    ],
+    "CVE-2024-51567": [
+        {
+            "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files",
+            "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/"
+        }
+    ],
+    "CVE-2026-137330": [
+        {
+            "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+        }
+    ]
+}

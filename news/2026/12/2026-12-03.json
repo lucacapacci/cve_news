@@ -248,5 +248,11 @@
             "title": "CISA KEV Addition: CVE-2026-87887",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
         }
+    ],
+    "CVE-2026-139281": [
+        {
+            "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+            "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+        }
     ]
 }
