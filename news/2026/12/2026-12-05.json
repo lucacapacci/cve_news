@@ -26,5 +26,59 @@
             "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
             "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
         }
+    ],
+    "CVE-2026-58072": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-32238": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-24849": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-124488": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-124446": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-124469": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-124490": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-124450": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-126443": [
+        {
+            "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
+            "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
     ]
 }
