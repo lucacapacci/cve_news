@@ -14,5 +14,17 @@
             "title": "CVE-2026-85259 | Critical RCE Flaw in Gemini CLI GitHub Actions Workflows \u2014 How to Fix",
             "link": "https://hackersonlineclub.com/cve-2026-85259-gemini-cli-github-actions-rce/"
         }
+    ],
+    "CVE-2026-80325": [
+        {
+            "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+            "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        }
+    ],
+    "CVE-2026-139934": [
+        {
+            "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+            "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+        }
     ]
 }
