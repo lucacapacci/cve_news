@@ -1,0 +1,18 @@
+{
+    "CVE-2026-87887": [
+        {
+            "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
+            "link": "https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html"
+        },
+        {
+            "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+            "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        }
+    ],
+    "CVE-2026-85259": [
+        {
+            "title": "CVE-2026-85259 | Critical RCE Flaw in Gemini CLI GitHub Actions Workflows \u2014 How to Fix",
+            "link": "https://hackersonlineclub.com/cve-2026-85259-gemini-cli-github-actions-rce/"
+        }
+    ]
+}

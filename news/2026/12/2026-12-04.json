@@ -151,6 +151,10 @@
         {
             "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers",
             "link": "https://cyberpress.org/acronis-backup-flaw/"
+        },
+        {
+            "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+            "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
         }
     ],
     "CVE-2026-125686": [
@@ -327,18 +331,30 @@
         {
             "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files",
             "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/"
+        },
+        {
+            "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+            "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
         }
     ],
     "CVE-2026-137330": [
         {
             "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
             "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+        },
+        {
+            "title": "Critical vBulletin2Shell Flaw Lets Hackers Execute Server Commands Without Login",
+            "link": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/"
         }
     ],
     "CVE-2026-136858": [
         {
             "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
             "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        },
+        {
+            "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+            "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
         }
     ],
     "CVE-2026-90436": [
@@ -349,6 +365,10 @@
         {
             "title": "Hackers Exploit 4EverAble2Shell to Take Control of N-central Servers and Install Crypto Miners",
             "link": "https://cyberpress.org/hackers-hijack-n-central-servers/"
+        },
+        {
+            "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+            "link": "https://cybersecuritynews.com/4everable2shell-flaw/"
         }
     ],
     "CVE-2026-19215": [
@@ -409,6 +429,30 @@
         {
             "title": "CVE-2026-142134 \u2013 Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/"
+        }
+    ],
+    "CVE-2024-28000": [
+        {
+            "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+            "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
+        }
+    ],
+    "CVE-2026-139934": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-139934",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
+        }
+    ],
+    "CVE-2026-80325": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-80325",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325"
+        }
+    ],
+    "CVE-2026-80326": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-80326",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
         }
     ]
 }
