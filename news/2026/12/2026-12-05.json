@@ -7,6 +7,10 @@
         {
             "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
             "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        },
+        {
+            "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+            "link": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
         }
     ],
     "CVE-2026-85259": [
@@ -79,6 +83,22 @@
         {
             "title": "Hackers Began Attacking OpenEMR Within a Day of Bug Disclosures, Stealing Credentials From Healthcare Systems",
             "link": "https://www.cysecurity.news/2026/12/hackers-began-attacking-openemr-within.html"
+        }
+    ],
+    "CVE-2026-136858": [
+        {
+            "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+            "link": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/"
+        },
+        {
+            "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+            "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        }
+    ],
+    "CVE-2026-124827": [
+        {
+            "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
+            "link": "https://www.infoworld.com/article/4256257/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw-2.html"
         }
     ]
 }
