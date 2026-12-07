@@ -7,6 +7,18 @@
         {
             "title": "Hackers Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
             "link": "https://cybersecuritynews.com/exchange-server-0-day-exploited/"
+        },
+        {
+            "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+            "link": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"
+        },
+        {
+            "title": "Microsoft warns of actively exploited Exchange Server OWA vulnerability",
+            "link": "https://www.csoonline.com/article/4257645/microsoft-warns-of-actively-exploited-exchange-server-owa-vulnerability.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-145693",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693"
         }
     ],
     "CVE-2026-129817": [
@@ -19,6 +31,44 @@
         {
             "title": "CISA Warns of Actively Exploited Microsoft Azure API Management Vulnerability",
             "link": "https://gbhackers.com/cisa-warns-of-microsoft-azure-api-management-vulnerability/"
+        },
+        {
+            "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+            "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        },
+        {
+            "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+        }
+    ],
+    "CVE-2026-125690": [
+        {
+            "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+        }
+    ],
+    "CVE-2026-123007": [
+        {
+            "title": "Don't wait for the patch: how to find your risk before vendor coverage arrives",
+            "link": "https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Don't wait for the patch: how to find your risk before vendor coverage arrives",
+            "link": "https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk"
+        }
+    ],
+    "CVE-2026-124906": [
+        {
+            "title": "Mozilla Firefox Use-After-Free Vulnerability Lets Attackers Crash Browsers via Malicious Web Pages",
+            "link": "https://gbhackers.com/mozilla-firefox-use-after-free-vulnerability/"
+        }
+    ],
+    "CVE-2026-118148": [
+        {
+            "title": "Microsoft Active Directory Vulnerability Allows Hackers to Hijack Kerberos Service Tickets",
+            "link": "https://gbhackers.com/microsoft-active-directory-vulnerability/"
         }
     ]
 }
