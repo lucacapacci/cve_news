@@ -31,6 +31,50 @@
         {
             "title": "Microsoft Releases Exchange Server Security Updates, Critical Zero-Day Remains Unfixed",
             "link": "https://cyberpress.org/exchange-server-security-updates-zero-day/"
+        },
+        {
+            "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+            "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+        },
+        {
+            "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+            "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+            "title": "Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure",
+            "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+        },
+        {
+            "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework"
+        },
+        {
+            "title": "NemesIIS \u2013 Microsoft IIS RCE Exploitation Observed in the Wild",
+            "link": "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/"
+        },
+        {
+            "title": "Critical Microsoft IIS NemesIIS Vulnerability Actively Exploited in the Wild",
+            "link": "https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/"
+        },
+        {
+            "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+            "link": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/"
+        },
+        {
+            "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
+            "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        },
+        {
+            "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+            "link": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-142748",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
         }
     ],
     "CVE-2026-145693": [
@@ -41,6 +85,14 @@
         {
             "title": "Microsoft Releases Exchange Server Security Updates, Critical Zero-Day Remains Unfixed",
             "link": "https://cyberpress.org/exchange-server-security-updates-zero-day/"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework"
+        },
+        {
+            "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+            "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
         }
     ],
     "CVE-2026-122783": [
@@ -67,6 +119,200 @@
         {
             "title": "Microsoft Windows BitLocker Flaw Could Let Hackers Execute Malicious Code Remotely",
             "link": "https://cyberpress.org/microsoft-windows-bitlocker-flaw/"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        },
+        {
+            "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
+            "link": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+            "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        },
+        {
+            "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
+            "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        }
+    ],
+    "CVE-2024-29059": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+            "listOnly": true
+        }
+    ],
+    "CVE-2017-7269": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+            "listOnly": true
+        }
+    ],
+    "CVE-2017-8759": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+            "listOnly": true
+        }
+    ],
+    "CVE-2020-1147": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+            "listOnly": true
+        }
+    ],
+    "CVE-2020-0646": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-38180": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-146837": [
+        {
+            "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
+            "link": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/"
+        }
+    ],
+    "CVE-2026-145112": [
+        {
+            "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
+            "link": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/"
+        }
+    ],
+    "CVE-2026-146838": [
+        {
+            "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
+            "link": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/"
+        }
+    ],
+    "CVE-2026-126170": [
+        {
+            "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+            "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-126262": [
+        {
+            "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+            "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-126261": [
+        {
+            "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+            "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-126260": [
+        {
+            "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+            "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-90817": [
+        {
+            "title": "Hackers Email Patients Links to Stolen Health Data as Redwire Targets US Healthcare Providers",
+            "link": "https://cybersecuritynews.com/hackers-email-patients-links/"
+        }
+    ],
+    "CVE-2026-40478": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-120166": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-120172": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-120171": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-120161": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-41901": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-40477": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-120164": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-91403": [
+        {
+            "title": "SAP Patches Critical Flaws Across Enterprise Products in December 2026 Security Update",
+            "link": "https://www.cysecurity.news/2026/12/sap-patches-critical-flaws-across.html"
+        }
+    ],
+    "CVE-2026-23871": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-23871",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+        }
+    ],
+    "CVE-2026-52910": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-52910",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910"
+        }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-145717",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-144435",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-131530",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530"
         }
     ]
 }
