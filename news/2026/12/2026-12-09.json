@@ -1,0 +1,72 @@
+{
+    "CVE-2026-42897": [
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+            "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/"
+        }
+    ],
+    "CVE-2026-135353": [
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+            "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/"
+        },
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, Critical Zero-Day Remains Unfixed",
+            "link": "https://cyberpress.org/exchange-server-security-updates-zero-day/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+            "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/"
+        },
+        {
+            "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+            "link": "https://cybersecuritynews.com/nemesiis-vulnerability/"
+        },
+        {
+            "title": "Microsoft IIS NemesIIS Vulnerability Allows Remote Code Execution With a Single HTTP Request",
+            "link": "https://gbhackers.com/microsoft-iis-nemesiis-vulnerability/"
+        },
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, Critical Zero-Day Remains Unfixed",
+            "link": "https://cyberpress.org/exchange-server-security-updates-zero-day/"
+        }
+    ],
+    "CVE-2026-145693": [
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+            "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/"
+        },
+        {
+            "title": "Microsoft Releases Exchange Server Security Updates, Critical Zero-Day Remains Unfixed",
+            "link": "https://cyberpress.org/exchange-server-security-updates-zero-day/"
+        }
+    ],
+    "CVE-2026-122783": [
+        {
+            "title": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+            "link": "https://cybersecuritynews.com/microsoft-teams-android-flaw/"
+        },
+        {
+            "title": "Microsoft Teams Vulnerability Allows Hackers to Hijack Android User Accounts via Malicious Notifications",
+            "link": "https://gbhackers.com/microsoft-teams-vulnerability-2/"
+        },
+        {
+            "title": "Microsoft Teams Android Flaw Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+            "link": "https://cyberpress.org/microsoft-teams-android-flaw/"
+        }
+    ],
+    "CVE-2026-69449": [
+        {
+            "title": "Microsoft Windows BitLocker Flaw Could Let Hackers Execute Malicious Code Remotely",
+            "link": "https://cyberpress.org/microsoft-windows-bitlocker-flaw/"
+        }
+    ],
+    "CVE-2026-124157": [
+        {
+            "title": "Microsoft Windows BitLocker Flaw Could Let Hackers Execute Malicious Code Remotely",
+            "link": "https://cyberpress.org/microsoft-windows-bitlocker-flaw/"
+        }
+    ]
+}
