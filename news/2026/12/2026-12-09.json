@@ -75,6 +75,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-142748",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+        },
+        {
+            "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+            "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
         }
     ],
     "CVE-2026-145693": [
@@ -139,6 +143,10 @@
         {
             "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
             "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework"
         }
     ],
     "CVE-2024-29059": [
