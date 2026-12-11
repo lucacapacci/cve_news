@@ -1,0 +1,110 @@
+{
+    "CVE-2026-147577": [
+        {
+            "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+            "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+    ],
+    "CVE-2026-111497": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-23871": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-52910": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        },
+        {
+            "title": "Microsoft Releases Out-of-Band IIS Security Update as Massive Attack Hits 3,000+ Servers",
+            "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/"
+        },
+        {
+            "title": "NemesIIS \u2013 Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
+            "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+        }
+    ],
+    "CVE-2026-57592": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-57593": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-57591": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-57594": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Microsoft Releases Out-of-Band IIS Security Update as Massive Attack Hits 3,000+ Servers",
+            "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/"
+        },
+        {
+            "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
+            "link": "https://gbhackers.com/microsoft-releases-out-of-band-security-update/"
+        }
+    ]
+}
