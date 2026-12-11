@@ -327,6 +327,10 @@
         {
             "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
             "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework"
+        },
+        {
+            "title": "NemesIIS, iis2bleed, and CVE-2026-105519: A Dual-Patch Remediation Guide for Microsoft IIS",
+            "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
         }
     ]
 }

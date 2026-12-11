@@ -51,6 +51,10 @@
         {
             "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
             "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        },
+        {
+            "title": "Cisco Warns of Actively Exploited Secure Email Gateway Zero-Day Allowing Root Access",
+            "link": "https://www.cysecurity.news/2026/12/cisco-warns-of-actively-exploited.html"
         }
     ],
     "CVE-2026-145717": [
@@ -71,6 +75,18 @@
         {
             "title": "NemesIIS \u2013 Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
             "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+        },
+        {
+            "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+            "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+        },
+        {
+            "title": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability",
+            "link": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-105519-microsoft-iis-zero-day-vulnerability/"
+        },
+        {
+            "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+            "link": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/"
         }
     ],
     "CVE-2026-57592": [
@@ -105,6 +121,156 @@
         {
             "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
             "link": "https://gbhackers.com/microsoft-releases-out-of-band-security-update/"
+        },
+        {
+            "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+            "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+            "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+            "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+        },
+        {
+            "title": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability",
+            "link": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-105519-microsoft-iis-zero-day-vulnerability/"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-140097",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        }
+    ],
+    "CVE-2026-0342": [
+        {
+            "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+            "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+        }
+    ],
+    "CVE-2026-145792": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145786": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145793": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145782": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
+            "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-145785": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145787": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145789": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145790": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145794": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2024-4215": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145783": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145788": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145791": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145784": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145795": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
+            "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-141122": [
+        {
+            "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
+        }
+    ],
+    "CVE-2026-141123": [
+        {
+            "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
+        }
+    ],
+    "CVE-2026-130807": [
+        {
+            "title": "Imperva Protects Against CVE-2026-130807: Apache HTTP Server Vulnerability",
+            "link": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-130807-apache-http-server-vulnerability/"
         }
     ]
 }
