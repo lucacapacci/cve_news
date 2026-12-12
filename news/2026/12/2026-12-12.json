@@ -1,0 +1,14 @@
+{
+    "CVE-2026-141123": [
+        {
+            "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
+        }
+    ],
+    "CVE-2026-141122": [
+        {
+            "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
+        }
+    ]
+}

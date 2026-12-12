@@ -272,5 +272,11 @@
             "title": "Imperva Protects Against CVE-2026-130807: Apache HTTP Server Vulnerability",
             "link": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-130807-apache-http-server-vulnerability/"
         }
+    ],
+    "CVE-2026-143532": [
+        {
+            "title": "Linux Patches Nine-Year-Old TCP Port Hijacking Flaw",
+            "link": "https://www.esecurityplanet.com/vulnerabilities/news-linux-tcp-port-hijacking-flaw-patch/"
+        }
     ]
 }
