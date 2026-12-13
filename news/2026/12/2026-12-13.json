@@ -1,0 +1,20 @@
+{
+    "CVE-2026-145717": [
+        {
+            "title": "CISA Flags Exploited F5 Flaws as Patches Roll Out",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-exploited-f5-flaws-as.html"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "CISA Flags Exploited F5 Flaws as Patches Roll Out",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-exploited-f5-flaws-as.html"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+            "link": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero"
+        }
+    ]
+}
