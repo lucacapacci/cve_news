@@ -10,5 +10,35 @@
             "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
             "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
         }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+            "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+            "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+            "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+            "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+            "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+        },
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        }
     ]
 }
