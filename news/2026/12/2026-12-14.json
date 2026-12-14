@@ -1,0 +1,8 @@
+{
+    "CVE-2026-142748": [
+        {
+            "title": "Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours",
+            "link": "https://cybersecuritynews.com/nemesiis-exploit/"
+        }
+    ]
+}
