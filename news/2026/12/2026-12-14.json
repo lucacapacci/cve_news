@@ -3,6 +3,48 @@
         {
             "title": "Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours",
             "link": "https://cybersecuritynews.com/nemesiis-exploit/"
+        },
+        {
+            "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+            "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        },
+        {
+            "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+            "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+        },
+        {
+            "title": "Etherscan Servers Hacked by Exploiting NemesIIS and IIS2Bleed Vulnerabilities",
+            "link": "https://gbhackers.com/etherscan-servers-hacked-by-exploiting-nemesiis/"
+        },
+        {
+            "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+            "link": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+            "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        },
+        {
+            "title": "Etherscan Servers Hacked by Exploiting NemesIIS and IIS2Bleed Vulnerabilities",
+            "link": "https://gbhackers.com/etherscan-servers-hacked-by-exploiting-nemesiis/"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        },
+        {
+            "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+            "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+            "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
         }
     ]
 }
