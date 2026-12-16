@@ -1,0 +1,14 @@
+{
+    "CVE-2026-145930": [
+        {
+            "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+            "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        }
+    ],
+    "CVE-2026-131524": [
+        {
+            "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+            "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        }
+    ]
+}

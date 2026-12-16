@@ -17,6 +17,14 @@
         {
             "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
             "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        },
+        {
+            "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+            "link": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-120017",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017"
         }
     ],
     "CVE-2026-123903": [
@@ -150,12 +158,227 @@
             "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
             "link": "https://blog.qualys.com/category/vulnerabilities-threat-research",
             "listOnly": true
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-145705",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705"
         }
     ],
     "CVE-2026-44816": [
         {
             "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
             "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        }
+    ],
+    "CVE-2026-142383": [
+        {
+            "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+            "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        },
+        {
+            "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+            "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-142383",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
+        }
+    ],
+    "CVE-2026-140028": [
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-137115": [
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-138046": [
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-136450": [
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-137599": [
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-137918": [
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-47890": [
+        {
+            "title": "Oracle Critical Security Patch Update, December 2026 Review",
+            "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        }
+    ],
+    "CVE-2026-127566": [
+        {
+            "title": "Oracle Critical Security Patch Update, December 2026 Review",
+            "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        }
+    ],
+    "CVE-2026-65905": [
+        {
+            "title": "Oracle Critical Security Patch Update, December 2026 Review",
+            "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        }
+    ],
+    "CVE-2022-26771": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2022-26771",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771"
+        }
+    ],
+    "CVE-2022-32793": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2022-32793",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793"
+        }
+    ],
+    "CVE-2024-3157": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2024-3157",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157"
+        }
+    ],
+    "CVE-2024-37152": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2024-37152",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152"
+        }
+    ],
+    "CVE-2022-0342": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2022-0342",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342"
+        }
+    ],
+    "CVE-2023-45648": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2023-45648",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648"
+        }
+    ],
+    "CVE-2024-25608": [
+        {
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2024-25608",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608"
+        }
+    ],
+    "CVE-2025-29927": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-29927",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
+        }
+    ],
+    "CVE-2026-86934": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-86934",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934"
+        }
+    ],
+    "CVE-2026-58072": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-58072",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072"
+        }
+    ],
+    "CVE-2026-58073": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-58073",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073"
+        }
+    ],
+    "CVE-2026-41225": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-41225",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225"
+        }
+    ],
+    "CVE-2025-54249": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-54249",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249"
+        }
+    ],
+    "CVE-2025-4576": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-4576",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576"
+        }
+    ],
+    "CVE-2025-4123": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-4123",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123"
+        }
+    ],
+    "CVE-2025-4388": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-4388",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388"
+        }
+    ],
+    "CVE-2025-46337": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-46337",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337"
+        }
+    ],
+    "CVE-2024-38474": [
+        {
+            "title": "CISA KEV Addition: CVE-2024-38474",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474"
+        }
+    ],
+    "CVE-2026-131524": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-131524",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
         }
     ]
 }
