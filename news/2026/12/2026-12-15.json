@@ -3,6 +3,62 @@
         {
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        },
+        {
+            "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+            "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+            "title": "Microsoft Warns AI-Driven Cyberattacks Can Compromise Enterprise Networks in Hours",
+            "link": "https://cyberpress.org/microsoft-warns-ai-driven-cyberattacks/"
+        }
+    ],
+    "CVE-2026-141110": [
+        {
+            "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+            "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+            "link": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/"
+        }
+    ],
+    "CVE-2026-118737": [
+        {
+            "title": "Microsoft Warns Windows 11 Users of Five-Digit Build Number Compatibility Issues",
+            "link": "https://cyberpress.org/microsoft-warns-windows-11/"
+        }
+    ],
+    "CVE-2026-150291": [
+        {
+            "title": "AWS Defect Detection Application Flaws Allow S3 Bucket Access and Administrator Privilege Escalation",
+            "link": "https://cyberpress.org/aws-defect-detection-application-flaws/"
+        }
+    ],
+    "CVE-2026-150290": [
+        {
+            "title": "AWS Defect Detection Application Flaws Allow S3 Bucket Access and Administrator Privilege Escalation",
+            "link": "https://cyberpress.org/aws-defect-detection-application-flaws/"
+        }
+    ],
+    "CVE-2026-150126": [
+        {
+            "title": "AWS Defect Detection Application Flaws Allow S3 Bucket Access and Administrator Privilege Escalation",
+            "link": "https://cyberpress.org/aws-defect-detection-application-flaws/"
+        }
+    ],
+    "CVE-2026-142119": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-142119",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142119"
+        }
+    ],
+    "CVE-2026-123903": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-123903",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
         }
     ]
 }
