@@ -3,18 +3,38 @@
         {
             "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
             "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        },
+        {
+            "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
+            "link": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/"
+        },
+        {
+            "title": "Linux Dirty Wrap Vulnerability (CVE-2026-145930) Allows Local Users to Gain Root Access",
+            "link": "https://gbhackers.com/linux-dirty-wrap-vulnerability-cve-2026-145930/"
         }
     ],
     "CVE-2026-131524": [
         {
             "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
             "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+            "title": "Cisco Confirms Hackers Actively Exploiting ASA and FTD 0-Day Flaw to Gain Root Access",
+            "link": "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access",
+            "link": "https://gbhackers.com/hackers-exploit-critical-cisco-firewall-vpn-vulnerability/"
         }
     ],
     "CVE-2026-142748": [
         {
             "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
             "link": "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix"
+        },
+        {
+            "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
+            "link": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/"
         }
     ],
     "CVE-2026-151802": [
@@ -27,6 +47,62 @@
         {
             "title": "CVE-2026-149930 \u2013 Command injection through alias arguments in AWS CLI on Windows",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/"
+        }
+    ],
+    "CVE-2026-142383": [
+        {
+            "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
+            "link": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/"
+        }
+    ],
+    "CVE-2024-0646": [
+        {
+            "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
+            "link": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2026-41940": [
+        {
+            "title": "Hackers Weaponize GitHub Actions to Breach cPanel Servers and Steal Nearly 200,000 Credentials.",
+            "link": "https://gbhackers.com/cpanel-server-exploitation/"
+        },
+        {
+            "title": "Shellpanel Hackers Abuse GitHub Actions to Exploit cPanel Servers and Harvest 195,501 Credentials",
+            "link": "https://cyberpress.org/shellpanel-harvests-195501-credentials/"
+        }
+    ],
+    "CVE-2026-151754": [
+        {
+            "title": "Barracuda Email Security Gateway Vulnerability CVE-2026-151754 Under Active Exploitation",
+            "link": "https://gbhackers.com/barracuda-email-security-gateway-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
+            "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        }
+    ],
+    "CVE-2026-111560": [
+        {
+            "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
+            "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        }
+    ],
+    "CVE-2026-116606": [
+        {
+            "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
+            "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        }
+    ],
+    "CVE-2026-120017": [
+        {
+            "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+            "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
         }
     ]
 }
