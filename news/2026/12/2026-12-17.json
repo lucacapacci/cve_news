@@ -25,6 +25,14 @@
         {
             "title": "Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access",
             "link": "https://gbhackers.com/hackers-exploit-critical-cisco-firewall-vpn-vulnerability/"
+        },
+        {
+            "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+            "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+        },
+        {
+            "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+            "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
         }
     ],
     "CVE-2026-142748": [
@@ -35,6 +43,14 @@
         {
             "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
             "link": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/"
+        },
+        {
+            "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
+            "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/"
+        },
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
         }
     ],
     "CVE-2026-151802": [
@@ -53,6 +69,10 @@
         {
             "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        },
+        {
+            "title": "Hackers Exploit FortiWeb Vulnerability to Create Backdoor Admin Accounts and Steal Credentials",
+            "link": "https://cyberpress.org/fortiweb-vulnerability/"
         }
     ],
     "CVE-2026-105519": [
@@ -103,6 +123,80 @@
         {
             "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
             "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        },
+        {
+            "title": "Critical SAP NetWeaver Authentication Bypass Vulnerability Actively Exploited in the Wild",
+            "link": "https://gbhackers.com/critical-sap-netweaver-authentication-bypass-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
+            "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+            "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+        },
+        {
+            "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
+            "link": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/"
+        },
+        {
+            "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
+            "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/"
+        }
+    ],
+    "CVE-2026-154269": [
+        {
+            "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
+            "link": "https://gbhackers.com/critical-drupal-core-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical Drupal JSON:API Vulnerability to Access Restricted Data",
+            "link": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
+        }
+    ],
+    "CVE-2026-9082": [
+        {
+            "title": "Hackers Exploit Critical Drupal JSON:API Vulnerability to Access Restricted Data",
+            "link": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
+        }
+    ],
+    "CVE-2025-31324": [
+        {
+            "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
+            "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        }
+    ],
+    "CVE-2025-42884": [
+        {
+            "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
+            "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        }
+    ],
+    "CVE-2026-98432": [
+        {
+            "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+        }
+    ],
+    "CVE-2026-127148": [
+        {
+            "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+        }
+    ],
+    "CVE-2026-121005": [
+        {
+            "title": "Siemens Tecnomatix Plant Simulation",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+        }
+    ],
+    "CVE-2026-121004": [
+        {
+            "title": "Siemens Tecnomatix Plant Simulation",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
         }
     ]
 }
