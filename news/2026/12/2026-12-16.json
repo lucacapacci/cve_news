@@ -67,6 +67,10 @@
         {
             "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
             "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        },
+        {
+            "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+            "link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
         }
     ],
     "CVE-2026-20961": [
