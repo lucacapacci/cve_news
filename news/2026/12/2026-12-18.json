@@ -13,12 +13,20 @@
         {
             "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
             "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+        },
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
         }
     ],
     "CVE-2026-133146": [
         {
             "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
             "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
+        {
+            "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+            "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
         }
     ],
     "CVE-2026-138442": [
@@ -29,6 +37,10 @@
         {
             "title": "Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code",
             "link": "https://gbhackers.com/critical-servicenow-flaw/"
+        },
+        {
+            "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+            "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
         }
     ],
     "CVE-2026-152654": [
@@ -45,6 +57,10 @@
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware vulnerabilities allow code execution on the host",
+            "link": "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html"
         }
     ],
     "CVE-2026-151754": [
@@ -55,6 +71,10 @@
         {
             "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
             "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+        },
+        {
+            "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+            "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
         }
     ],
     "CVE-2026-128988": [
@@ -157,6 +177,10 @@
         {
             "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
             "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        },
+        {
+            "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+            "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
         }
     ],
     "CVE-2024-25608": [
@@ -211,6 +235,106 @@
         {
             "title": "CVE-2026-151802 \u2013 Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/"
+        }
+    ],
+    "CVE-2026-146888": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-146888",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888"
+        }
+    ],
+    "CVE-2026-133518": [
+        {
+            "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+            "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
+        }
+    ],
+    "CVE-2026-129922": [
+        {
+            "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+            "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
+        }
+    ],
+    "CVE-2026-131526": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-131525": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-131529": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-131527": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-152070": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-152070",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070"
+        }
+    ],
+    "CVE-2026-152079": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-152079",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
+        }
+    ],
+    "CVE-2026-146879": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-146879",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
+        }
+    ],
+    "CVE-2026-146868": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-146868",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868"
+        }
+    ],
+    "CVE-2026-146859": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-146859",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859"
+        }
+    ],
+    "CVE-2026-146857": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-146857",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857"
+        }
+    ],
+    "CVE-2026-155117": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-155117",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117"
+        }
+    ],
+    "CVE-2026-155111": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-155111",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111"
+        }
+    ],
+    "CVE-2026-155112": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-155112",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112"
         }
     ]
 }
