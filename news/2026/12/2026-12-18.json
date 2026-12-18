@@ -1,0 +1,18 @@
+{
+    "CVE-2026-145705": [
+        {
+            "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
+            "link": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/"
+        }
+    ],
+    "CVE-2026-131524": [
+        {
+            "title": "Cisco patched a major VPN security hole in September, but didn\u2019t tell customers until mid-December",
+            "link": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html"
+        },
+        {
+            "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+            "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+        }
+    ]
+}
