@@ -290,12 +290,28 @@
         {
             "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        },
+        {
+            "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+            "link": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat"
         }
     ],
     "CVE-2026-147536": [
         {
             "title": "Crebri Technologies ERP",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+        }
+    ],
+    "CVE-2026-44031": [
+        {
+            "title": "OFFIS DCMTK",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        }
+    ],
+    "CVE-2026-125131": [
+        {
+            "title": "OFFIS DCMTK",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
         }
     ]
 }
