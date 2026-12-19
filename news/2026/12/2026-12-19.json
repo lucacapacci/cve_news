@@ -20,5 +20,276 @@
             "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
             "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
         }
+    ],
+    "CVE-2026-150577": [
+        {
+            "title": "Apache Traffic Server Hit by 39 Vulnerabilities Enabling Request Smuggling and Access Control Bypass",
+            "link": "https://gbhackers.com/apache-traffic-server-hit/"
+        },
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-114016": [
+        {
+            "title": "macOS Security Flaw Lets Attackers Steal Wi-Fi Passwords, VPN Credentials, and Private Keys",
+            "link": "https://gbhackers.com/macos-security-flaw/"
+        },
+        {
+            "title": "Apple Fixes macOS securityd Flaw That Exposed System Keychain Passwords and Private Keys",
+            "link": "https://cyberpress.org/apple-macos-securityd-flaw/"
+        }
+    ],
+    "CVE-2026-150532": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150583": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150522": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150538": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150580": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150540": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150535": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150551": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150546": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150543": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150578": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150579": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150529": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150545": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150524": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150542": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150547": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150533": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150536": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-63717": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150526": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-63715": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150582": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150549": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150537": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150527": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150525": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150539": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150550": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150528": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150523": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150541": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150581": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150544": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150530": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150534": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150548": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-150531": [
+        {
+            "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
+            "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        }
     ]
 }
