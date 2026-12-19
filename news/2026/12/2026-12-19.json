@@ -1,0 +1,14 @@
+{
+    "CVE-2026-151754": [
+        {
+            "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
+            "link": "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html"
+        }
+    ],
+    "CVE-2026-142383": [
+        {
+            "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
+            "link": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html"
+        }
+    ]
+}

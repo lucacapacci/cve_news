@@ -51,6 +51,10 @@
         {
             "title": "Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances",
             "link": "https://gbhackers.com/critical-sonicwall-vulnerability/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical SonicWall SMA 1000 Flaw to Gain Unauthorized Access",
+            "link": "https://cyberpress.org/critical-sonicwall-sma-1000-flaw/"
         }
     ],
     "CVE-2026-149556": [
@@ -61,6 +65,10 @@
         {
             "title": "Critical VMware vulnerabilities allow code execution on the host",
             "link": "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-151754": [
@@ -287,12 +295,20 @@
         {
             "title": "CISA KEV Addition: CVE-2026-152070",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070"
+        },
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
         }
     ],
     "CVE-2026-152079": [
         {
             "title": "CISA KEV Addition: CVE-2026-152079",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
+        },
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
         }
     ],
     "CVE-2026-146879": [
@@ -335,6 +351,217 @@
         {
             "title": "CISA KEV Addition: CVE-2026-155112",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112"
+        }
+    ],
+    "CVE-2026-152074": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152075": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-41940": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152078": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152072": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-155250": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155253": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/"
+        }
+    ],
+    "CVE-2026-155243": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/"
+        }
+    ],
+    "CVE-2026-155252": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155257": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155247": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155246": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155244": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155248": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155245": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155255": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155251": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155249": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155254": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155242": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/"
+        }
+    ],
+    "CVE-2026-155256": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-149566": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149558": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149559": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149565": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149562": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149568": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149563": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149564": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149557": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149560": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149561": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2026-149567": [
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ]
 }
