@@ -313,5 +313,17 @@
             "title": "OFFIS DCMTK",
             "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
         }
+    ],
+    "CVE-2026-146833": [
+        {
+            "title": "Inductive Automation Ignition",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+        }
+    ],
+    "CVE-2026-147700": [
+        {
+            "title": "Lantronix Inc. EDS5000",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+        }
     ]
 }
