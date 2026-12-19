@@ -291,5 +291,11 @@
             "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
         }
+    ],
+    "CVE-2026-147536": [
+        {
+            "title": "Crebri Technologies ERP",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+        }
     ]
 }
