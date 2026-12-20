@@ -38,5 +38,121 @@
             "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
             "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
         }
+    ],
+    "CVE-2026-152843": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152841": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152837": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152833": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152830": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152842": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152834": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152839": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152836": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152832": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-153957": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152835": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152838": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152840": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152845": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152844": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-152831": [
+        {
+            "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+            "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/"
+        }
     ]
 }
