@@ -4,5 +4,11 @@
             "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
             "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
         }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
+            "link": "https://cybersecuritynews.com/critical-vite-flaw-exploited/"
+        }
     ]
 }
