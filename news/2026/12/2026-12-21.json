@@ -115,5 +115,45 @@
             "link": "https://cyberpress.org/wireshark-fixes-17-security-flaws/",
             "listOnly": true
         }
+    ],
+    "CVE-2026-126124": [
+        {
+            "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+            "link": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/"
+        }
+    ],
+    "CVE-2026-113929": [
+        {
+            "title": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
+            "link": "https://cybersecuritynews.com/macos-syslogd-vulnerability/"
+        },
+        {
+            "title": "macOS syslogd Flaw Allows Malicious Apps to Gain Root Privileges",
+            "link": "https://gbhackers.com/macos-syslogd-flaw/"
+        }
+    ],
+    "CVE-2026-67532": [
+        {
+            "title": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
+            "link": "https://cybersecuritynews.com/frontmcp-flaw/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
+            "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"
+        }
+    ],
+    "CVE-2017-10271": [
+        {
+            "title": "UK Tax Agency HMRC Reprimanded After Hack Exposes Data of 8.5 Million People",
+            "link": "https://www.cysecurity.news/2026/12/uk-tax-agency-hmrc-reprimanded-after.html"
+        }
+    ],
+    "CVE-2020-2555": [
+        {
+            "title": "UK Tax Agency HMRC Reprimanded After Hack Exposes Data of 8.5 Million People",
+            "link": "https://www.cysecurity.news/2026/12/uk-tax-agency-hmrc-reprimanded-after.html"
+        }
     ]
 }
