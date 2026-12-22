@@ -1,0 +1,32 @@
+{
+    "CVE-2026-145459": [
+        {
+            "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+            "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+        },
+        {
+            "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+            "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        },
+        {
+            "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+            "link": "https://cybersecuritynews.com/iphone-zero-day/"
+        },
+        {
+            "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+            "link": "https://gbhackers.com/apple-warns-of-iphone-zero-day-vulnerability/"
+        }
+    ],
+    "CVE-2026-114015": [
+        {
+            "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+            "link": "https://cybersecuritynews.com/iphone-zero-day/"
+        }
+    ],
+    "CVE-2026-145443": [
+        {
+            "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+            "link": "https://cybersecuritynews.com/iphone-zero-day/"
+        }
+    ]
+}
