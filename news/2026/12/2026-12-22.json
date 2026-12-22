@@ -15,6 +15,14 @@
         {
             "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
             "link": "https://gbhackers.com/apple-warns-of-iphone-zero-day-vulnerability/"
+        },
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        },
+        {
+            "title": "Apple patches iPhone zero-day CVE-2026-145459",
+            "link": "https://www.cybermaterial.com/p/apple-patches-iphone-zero-day-cve"
         }
     ],
     "CVE-2026-114015": [
@@ -27,6 +35,116 @@
         {
             "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
             "link": "https://cybersecuritynews.com/iphone-zero-day/"
+        }
+    ],
+    "CVE-2026-132473": [
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
+        },
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-132556": [
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
+        },
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-112579": [
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
+        },
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-132383": [
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
+        },
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-143945": [
+        {
+            "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
+            "link": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"
+        }
+    ],
+    "CVE-2024-3400": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-59822": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2022-1388": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-12795": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
+            "link": "https://gbhackers.com/sorry-ransomware-deployment/"
+        },
+        {
+            "title": "Hackers Use AI Agents to Exploit Critical NemesIIS Flaw, Steal Credentials and Exfiltrate Database Data",
+            "link": "https://cyberpress.org/critical-nemesiis-flaw/"
+        },
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/category/qualys-insights"
+        }
+    ],
+    "CVE-2026-26129": [
+        {
+            "title": "Microsoft Copilot Gets GPT-6.3 Astra With Advanced AI Reasoning and Cybersecurity Safeguards",
+            "link": "https://cyberpress.org/microsoft-copilot-gets-gpt-6-3-astra/"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/category/qualys-insights"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/category/qualys-insights"
         }
     ]
 }
