@@ -1,0 +1,102 @@
+{
+    "CVE-2026-143945": [
+        {
+            "title": "Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request",
+            "link": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/"
+        }
+    ],
+    "CVE-2026-44690": [
+        {
+            "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+            "link": "https://cybersecuritynews.com/dns-security-flaws/"
+        }
+    ],
+    "CVE-2026-52688": [
+        {
+            "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+            "link": "https://cybersecuritynews.com/dns-security-flaws/"
+        }
+    ],
+    "CVE-2026-11721": [
+        {
+            "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+            "link": "https://cybersecuritynews.com/dns-security-flaws/"
+        }
+    ],
+    "CVE-2026-138442": [
+        {
+            "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/"
+        },
+        {
+            "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code",
+            "link": "https://gbhackers.com/servicenow-ai-platform-zero-day/"
+        },
+        {
+            "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/"
+        }
+    ],
+    "CVE-2026-129922": [
+        {
+            "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/"
+        },
+        {
+            "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/"
+        }
+    ],
+    "CVE-2026-133518": [
+        {
+            "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/"
+        },
+        {
+            "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide",
+            "link": "https://cyberpress.org/nemesiis-rce-flaw/"
+        }
+    ],
+    "CVE-2026-6875": [
+        {
+            "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/"
+        }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "Trellix Confirms Zero-Day Attacks Targeting Internet-Facing HX Appliances, Releases Emergency Hotfixes",
+            "link": "https://cyberpress.org/trellix-confirms-zero-day-attacks/"
+        }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "Trellix Confirms Zero-Day Attacks Targeting Internet-Facing HX Appliances, Releases Emergency Hotfixes",
+            "link": "https://cyberpress.org/trellix-confirms-zero-day-attacks/"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "Trellix Confirms Zero-Day Attacks Targeting Internet-Facing HX Appliances, Releases Emergency Hotfixes",
+            "link": "https://cyberpress.org/trellix-confirms-zero-day-attacks/"
+        }
+    ],
+    "CVE-2026-121278": [
+        {
+            "title": "Critical Adobe AEM Vulnerability Enables Attackers to Execute Arbitrary Code Without User Interaction",
+            "link": "https://cyberpress.org/critical-adobe-aem-vulnerability/"
+        }
+    ],
+    "CVE-2026-53921": [
+        {
+            "title": "OpenWrt Fixes 13-Year-Old Web Server Flaw That Let Attackers Run Commands as Root on Routers",
+            "link": "https://www.cysecurity.news/2026/12/openwrt-fixes-13-year-old-web-server.html"
+        }
+    ]
+}
