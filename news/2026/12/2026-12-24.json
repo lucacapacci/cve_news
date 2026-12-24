@@ -1,0 +1,63 @@
+{
+    "CVE-2026-156441": [
+        {
+            "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+        }
+    ],
+    "CVE-2026-143945": [
+        {
+            "title": "Critical Node.js JSON.parse Vulnerability Allows Hackers to Execute Code Remotely",
+            "link": "https://gbhackers.com/critical-node-js-json-parse-vulnerability/"
+        },
+        {
+            "title": "Hackers Can Exploit Critical Node.js JSON.parse Flaw to Execute Code on Servers",
+            "link": "https://cyberpress.org/critical-node-js-json-parse-flaw/"
+        }
+    ],
+    "CVE-2026-146282": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-146294": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-157519": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/"
+        }
+    ],
+    "CVE-2026-146388": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/"
+        }
+    ],
+    "CVE-2026-146274": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-146391": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/"
+        }
+    ],
+    "CVE-2026-157425": [
+        {
+            "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+            "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/"
+        }
+    ]
+}
