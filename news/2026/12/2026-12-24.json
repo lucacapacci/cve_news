@@ -59,5 +59,35 @@
             "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
             "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/"
         }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        }
+    ],
+    "CVE-2026-32475": [
+        {
+            "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+            "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        }
+    ],
+    "CVE-2026-5718": [
+        {
+            "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+            "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        }
+    ],
+    "CVE-2026-0740": [
+        {
+            "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+            "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Defenses Against AI-Driven Cyber Threats",
+            "link": "https://cyberpress.org/palo-alto-networks-acquire-terra-security/"
+        }
     ]
 }
