@@ -70,24 +70,120 @@
         {
             "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
             "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        },
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2026-5718": [
         {
             "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
             "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        },
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/"
         }
     ],
     "CVE-2026-0740": [
         {
             "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
             "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        },
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/"
         }
     ],
     "CVE-2026-142748": [
         {
             "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Defenses Against AI-Driven Cyber Threats",
             "link": "https://cyberpress.org/palo-alto-networks-acquire-terra-security/"
+        }
+    ],
+    "CVE-2026-115867": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-18351": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-123751": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-106125": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-15748": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-87902": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-13001": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-3891": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-14282": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-81780": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-118423": [
+        {
+            "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+            "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-126983": [
+        {
+            "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+            "link": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/"
         }
     ]
 }
