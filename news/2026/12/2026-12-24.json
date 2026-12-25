@@ -185,5 +185,40 @@
             "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
             "link": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/"
         }
+    ],
+    "CVE-2026-82078": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-81578": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-27350": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-27351": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-2533": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
     ]
 }

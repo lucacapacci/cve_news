@@ -1,0 +1,14 @@
+{
+    "CVE-2026-114015": [
+        {
+            "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+            "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        }
+    ]
+}
