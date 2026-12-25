@@ -34,5 +34,53 @@
             "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root",
             "link": "https://cybersecuritynews.com/debian-anacron-backdoor/"
         }
+    ],
+    "CVE-2026-150519": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-156441": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-156442": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-154040": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-139968": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-144980": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-125615": [
+        {
+            "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
+            "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-157312": [
+        {
+            "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+            "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+        }
     ]
 }
