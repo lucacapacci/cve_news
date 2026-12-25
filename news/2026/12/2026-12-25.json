@@ -3,12 +3,36 @@
         {
             "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
             "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        },
+        {
+            "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
+            "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/"
+        },
+        {
+            "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically",
+            "link": "https://cyberpress.org/apple-airdrop-vulnerability/"
         }
     ],
     "CVE-2026-142748": [
         {
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        }
+    ],
+    "CVE-2024-3094": [
+        {
+            "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+            "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+        }
+    ],
+    "CVE-2026-159651": [
+        {
+            "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+            "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+        },
+        {
+            "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root",
+            "link": "https://cybersecuritynews.com/debian-anacron-backdoor/"
         }
     ]
 }
