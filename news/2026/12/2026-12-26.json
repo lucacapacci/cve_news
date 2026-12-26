@@ -1,0 +1,26 @@
+{
+    "CVE-2026-114015": [
+        {
+            "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+            "link": "https://cybersecuritynews.com/apple-tls-vulnerability/"
+        }
+    ],
+    "CVE-2026-145459": [
+        {
+            "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+            "link": "https://cybersecuritynews.com/apple-tls-vulnerability/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Microsoft IIS Vulnerability Exploited to Compromise Over 110 Servers in Just 34 Hours",
+            "link": "https://cyberpress.org/microsoft-iis-vulnerability-2/"
+        }
+    ],
+    "CVE-2026-159651": [
+        {
+            "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+            "link": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
+        }
+    ]
+}
