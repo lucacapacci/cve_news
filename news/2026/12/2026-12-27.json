@@ -1,0 +1,8 @@
+{
+    "CVE-2026-155101": [
+        {
+            "title": "MongoDB Patches Critical Ops Manager Bug Allowing Unauthorized Password Changes",
+            "link": "https://www.cysecurity.news/2026/12/mongodb-patches-critical-ops-manager.html"
+        }
+    ]
+}
