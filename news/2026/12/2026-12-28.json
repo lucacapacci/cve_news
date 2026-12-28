@@ -14,5 +14,17 @@
             "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
         }
+    ],
+    "CVE-2025-24472": [
+        {
+            "title": "Exposed Attacker Server Shows 238 FortiGate Firewalls Were Breached Across 27 Countries",
+            "link": "https://www.cysecurity.news/2026/12/exposed-attacker-server-shows-238.html"
+        }
+    ],
+    "CVE-2024-55591": [
+        {
+            "title": "Exposed Attacker Server Shows 238 FortiGate Firewalls Were Breached Across 27 Countries",
+            "link": "https://www.cysecurity.news/2026/12/exposed-attacker-server-shows-238.html"
+        }
     ]
 }
