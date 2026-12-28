@@ -4,5 +4,29 @@
             "title": "MongoDB Patches Critical Ops Manager Bug Allowing Unauthorized Password Changes",
             "link": "https://www.cysecurity.news/2026/12/mongodb-patches-critical-ops-manager.html"
         }
+    ],
+    "CVE-2026-156441": [
+        {
+            "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+            "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+        }
+    ],
+    "CVE-2026-156442": [
+        {
+            "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+            "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+        }
+    ],
+    "CVE-2026-144980": [
+        {
+            "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+            "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+        }
+    ],
+    "CVE-2026-125615": [
+        {
+            "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+            "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+        }
     ]
 }
