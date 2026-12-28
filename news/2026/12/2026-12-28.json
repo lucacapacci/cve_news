@@ -1,0 +1,18 @@
+{
+    "CVE-2026-160591": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+        },
+        {
+            "title": "Vim Flaw Lets Hackers Execute Commands Just by Opening a Malicious Text File",
+            "link": "https://cybersecuritynews.com/vim-command-execution-flaw/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        }
+    ]
+}
