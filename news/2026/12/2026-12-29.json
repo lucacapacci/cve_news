@@ -1,0 +1,34 @@
+{
+    "CVE-2026-81735": [
+        {
+            "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        },
+        {
+            "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/"
+        }
+    ],
+    "CVE-2026-90436": [
+        {
+            "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
+            "link": "https://cybersecuritynews.com/citrix-xenmobile-flaw/"
+        },
+        {
+            "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+            "link": "https://cybersecuritynews.com/citrix-cloud-breach/"
+        }
+    ],
+    "CVE-2026-157642": [
+        {
+            "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+            "link": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-160591": [
+        {
+            "title": "Vim Flaw Allows Command Execution When Opening Text Files",
+            "link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html"
+        }
+    ]
+}

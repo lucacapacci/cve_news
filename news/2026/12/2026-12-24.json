@@ -220,5 +220,47 @@
             "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
             "listOnly": true
         }
+    ],
+    "CVE-2026-150054": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160620": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160621": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160617": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
     ]
 }
