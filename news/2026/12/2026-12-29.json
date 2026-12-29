@@ -17,18 +17,50 @@
         {
             "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
             "link": "https://cybersecuritynews.com/citrix-cloud-breach/"
+        },
+        {
+            "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+            "link": "https://gbhackers.com/citrix-cloud-data-breach/"
         }
     ],
     "CVE-2026-157642": [
         {
             "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
             "link": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
+        },
+        {
+            "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+            "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
         }
     ],
     "CVE-2026-160591": [
         {
             "title": "Vim Flaw Allows Command Execution When Opening Text Files",
             "link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html"
+        }
+    ],
+    "CVE-2026-161211": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-161211",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211"
+        }
+    ],
+    "CVE-2026-52728": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-52728",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728"
+        }
+    ],
+    "CVE-2020-15175": [
+        {
+            "title": "CISA KEV Addition: CVE-2020-15175",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+        }
+    ],
+    "CVE-2026-149358": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-149358",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358"
         }
     ]
 }
