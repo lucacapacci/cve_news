@@ -26,5 +26,41 @@
             "title": "Exposed Attacker Server Shows 238 FortiGate Firewalls Were Breached Across 27 Countries",
             "link": "https://www.cysecurity.news/2026/12/exposed-attacker-server-shows-238.html"
         }
+    ],
+    "CVE-2024-24919": [
+        {
+            "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
+            "link": "https://cybersecuritynews.com/ai-hacking-agents/"
+        }
+    ],
+    "CVE-2026-99288": [
+        {
+            "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+            "link": "https://cybersecuritynews.com/linux-tcp-rce-exploit/"
+        }
+    ],
+    "CVE-2019-10639": [
+        {
+            "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+            "link": "https://cybersecuritynews.com/linux-tcp-rce-exploit/"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-152654",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+        }
+    ],
+    "CVE-2026-139968": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-139968",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
+        }
+    ],
+    "CVE-2026-155261": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-155261",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+        }
     ]
 }
