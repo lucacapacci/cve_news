@@ -25,6 +25,10 @@
         {
             "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
             "link": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/"
+        },
+        {
+            "title": "ConfusedTCP Linux Kernel Flaw Allows Remote Memory Corruption",
+            "link": "https://www.webpronews.com/confusedtcp-linux-kernel-flaw-allows-remote-memory-corruption/"
         }
     ],
     "CVE-2026-142748": [
@@ -37,6 +41,10 @@
         {
             "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
             "link": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/"
+        },
+        {
+            "title": "We Broke Out of ByteDance\u2019s Patched UI-TARS MCP Server With a Git Repo",
+            "link": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape"
         }
     ],
     "CVE-2026-162361": [
@@ -126,6 +134,14 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        },
+        {
+            "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+            "link": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html"
         }
     ],
     "CVE-2026-162359": [
@@ -184,6 +200,10 @@
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-160618",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
         }
     ],
     "CVE-2026-160620": [
@@ -206,6 +226,14 @@
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-160616",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
         }
     ],
     "CVE-2026-160619": [
@@ -216,6 +244,10 @@
         {
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-160619",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
         }
     ],
     "CVE-2026-160617": [
@@ -244,6 +276,86 @@
         {
             "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
             "link": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/"
+        }
+    ],
+    "CVE-2026-19490": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-156607": [
+        {
+            "title": "CVE-2026-156607 \u2013 Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/"
+        }
+    ],
+    "CVE-2026-157312": [
+        {
+            "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+            "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+        }
+    ],
+    "CVE-2026-94182": [
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-94182",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+        }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-107101",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+        }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-107105",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+        }
+    ],
+    "CVE-2026-149566": [
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-149566",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-13403",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+        }
+    ],
+    "CVE-2026-156608": [
+        {
+            "title": "CVE-2026-156608 \u2013 Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/"
+        }
+    ],
+    "CVE-2026-151871": [
+        {
+            "title": "CVE-2026-151871 \u2013 Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/"
         }
     ]
 }
