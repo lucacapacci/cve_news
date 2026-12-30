@@ -7,6 +7,10 @@
         {
             "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
             "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/"
+        },
+        {
+            "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+            "link": "https://gbhackers.com/bytedance-ui-tars-vulnerability/"
         }
     ],
     "CVE-2026-90436": [
@@ -31,6 +35,10 @@
         {
             "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
             "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        },
+        {
+            "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+            "link": "https://gbhackers.com/linux-firewall-flaw/"
         }
     ],
     "CVE-2026-160591": [
@@ -61,6 +69,18 @@
         {
             "title": "CISA KEV Addition: CVE-2026-149358",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358"
+        }
+    ],
+    "CVE-2026-149118": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/apache-activemq-flaw/"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication",
+            "link": "https://cyberpress.org/sonicwall-sma-1000-vulnerability/"
         }
     ]
 }
