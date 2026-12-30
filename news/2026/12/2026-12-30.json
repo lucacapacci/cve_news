@@ -32,5 +32,218 @@
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
+    ],
+    "CVE-2026-81735": [
+        {
+            "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+            "link": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/"
+        }
+    ],
+    "CVE-2026-162361": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162364": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162362": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162356": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162358": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162360": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-162357": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
+            "link": "https://gbhackers.com/critical-unifi-os-vulnerability/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162355": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162359": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-162363": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-160621": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150054": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160620": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/"
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/"
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-160617": [
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-157642": [
+        {
+            "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
+            "link": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/"
+        },
+        {
+            "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
+            "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/"
+        }
+    ],
+    "CVE-2026-126502": [
+        {
+            "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
+            "link": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/"
+        }
     ]
 }
