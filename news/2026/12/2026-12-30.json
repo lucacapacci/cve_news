@@ -1,0 +1,36 @@
+{
+    "CVE-2020-15175": [
+        {
+            "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
+            "link": "https://gbhackers.com/26-year-old-linux-glibc-flaw/"
+        },
+        {
+            "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+            "link": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks",
+            "link": "https://cybersecuritynews.com/sonicwall-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-157840": [
+        {
+            "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
+            "link": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        }
+    ]
+}

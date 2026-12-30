@@ -11,6 +11,10 @@
         {
             "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
             "link": "https://gbhackers.com/bytedance-ui-tars-vulnerability/"
+        },
+        {
+            "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+            "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
         }
     ],
     "CVE-2026-90436": [
