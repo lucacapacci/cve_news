@@ -59,6 +59,16 @@
         {
             "title": "CISA KEV Addition: CVE-2026-160777",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777"
+        },
+        {
+            "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+        }
+    ],
+    "CVE-2026-149407": [
+        {
+            "title": "Apache Software Foundation data breach exposed backups and credentials",
+            "link": "https://www.infoworld.com/article/4265860/apache-software-foundation-data-breach-exposed-backups-and-credentials-2.html"
         }
     ]
 }
