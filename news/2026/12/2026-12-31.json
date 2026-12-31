@@ -3,6 +3,62 @@
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-149566": [
+        {
+            "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+            "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        },
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-94182": [
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+            "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        }
+    ],
+    "CVE-2026-160777": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-160777",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777"
         }
     ]
 }
