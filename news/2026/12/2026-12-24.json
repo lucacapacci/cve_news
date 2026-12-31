@@ -262,5 +262,11 @@
             "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
             "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
         }
+    ],
+    "CVE-2026-94182": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
     ]
 }

@@ -3,6 +3,10 @@
         {
             "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
             "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        },
+        {
+            "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-136270": [
@@ -356,6 +360,12 @@
         {
             "title": "CVE-2026-151871 \u2013 Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/"
+        }
+    ],
+    "CVE-2026-52728": [
+        {
+            "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ]
 }
