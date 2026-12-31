@@ -17,6 +17,10 @@
         {
             "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
             "link": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+        },
+        {
+            "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+            "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
         }
     ],
     "CVE-2026-152654": [
@@ -33,6 +37,10 @@
         {
             "title": "ConfusedTCP Linux Kernel Flaw Allows Remote Memory Corruption",
             "link": "https://www.webpronews.com/confusedtcp-linux-kernel-flaw-allows-remote-memory-corruption/"
+        },
+        {
+            "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+            "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
         }
     ],
     "CVE-2026-142748": [
@@ -274,6 +282,10 @@
         {
             "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
             "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/"
+        },
+        {
+            "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+            "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
         }
     ],
     "CVE-2026-126502": [
@@ -366,6 +378,18 @@
         {
             "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+    ],
+    "CVE-2026-139281": [
+        {
+            "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+            "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
+        }
+    ],
+    "CVE-2026-151656": [
+        {
+            "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+            "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
         }
     ]
 }
