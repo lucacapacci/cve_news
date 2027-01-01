@@ -3,18 +3,34 @@
         {
             "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
             "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
+        },
+        {
+            "title": "Hackers Abuse Safari Security Flaws in iOS 27 to Steal iPhone Authentication Cookies via d0wnp0ur",
+            "link": "https://cyberpress.org/safari-security-flaws/"
         }
     ],
     "CVE-2026-132519": [
         {
             "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
             "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
+        },
+        {
+            "title": "d0wnp0ur Exploit Kit Targets iOS 27 Safari Vulnerabilities to Hijack iPhone Login Sessions",
+            "link": "https://gbhackers.com/d0wnp0ur-exploit-kit/"
+        },
+        {
+            "title": "Hackers Abuse Safari Security Flaws in iOS 27 to Steal iPhone Authentication Cookies via d0wnp0ur",
+            "link": "https://cyberpress.org/safari-security-flaws/"
         }
     ],
     "CVE-2026-160777": [
         {
             "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
             "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        },
+        {
+            "title": "U.S. CISA adds Halo Service Solutions HaloPSA\u00a0flaw to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ]
 }
