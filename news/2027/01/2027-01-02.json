@@ -1,0 +1,14 @@
+{
+    "CVE-2026-132519": [
+        {
+            "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+            "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+        }
+    ],
+    "CVE-2026-137719": [
+        {
+            "title": "ASUS Touchpad Driver Flaw Lets Attackers Execute Code With SYSTEM Privileges",
+            "link": "https://gbhackers.com/asus-touchpad-driver-flaw/"
+        }
+    ]
+}
